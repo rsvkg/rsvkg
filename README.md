@@ -95,7 +95,7 @@ Hello! I'm **Vikash Kumar Gupta**, a Full-Stack Laravel Developer with **4+ year
 
 | 🌐 Portfolio | 💼 LinkedIn | 📧 Email | 📱 Phone / WhatsApp |
 | :---: | :---: | :---: | :---: |
-| [rsvkg.github.io/resume](https://rsvkg.github.io/resume/) | [linkedin.com/in/rsvkg](https://www.linkedin.com/in/rsvkg/) | [vikashrsgupta@gmail.com](mailto:vikashrsgupta@gmail.com) | [+91 8953313162](https://wa.me/918953313162) |
+| [rsvkg.github.io/resume](https://rsvkg.github.io/resume/) | [linkedin.com/in/rsvkg](https://www.linkedin.com/in/rsvkg/) | [vikashrsgupta@gmail.com](mailto:vikashrsgupta@gmail.com)   |
 
 <br>
 
